@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eugenia V.Luna Prima Wanguwesio – Web Developer & UI/UX Designer</title>
+  <meta name="description" content="Portofolio Eugenia V. Luna Prima Wanguwesio, mahasiswa Teknik Informatika ITPLN.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#home">luna</a>
+    <nav id="menu">
+      <a href="#about">Tentang</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Proyek</a>
+      <a href="#experience">Pengalaman</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+    <button id="themeBtn" class="icon-btn" aria-label="Ganti tema">◐</button>
+    <button id="burger" class="icon-btn burger" aria-label="Buka menu">☰</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <canvas id="stars" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <div class="hero-text">
+          <p class="hello">Halo, saya</p>
+          <h1>Eugenia V.Luna Prima Wanguwesio</h1>
+          <p class="role">Seorang <span id="typed"></span><span class="caret"></span></p>
+          <p class="lead">Mahasiswa yang sedang menempuh pendidikan S1 Teknik Informatika di Institut Teknologi PLN Jakarta yang sedang memperdalami beberapa skill mendesain website dan mobile apps dan berkeiginan untuk menjadi seorang software engineer.</p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">Lihat proyek</a>
+            <a class="btn" href="#contact">Hubungi saya</a>
+          </div>
+          <p class="hint">Gerakkan kursor dan klik di area ini, bintangnya ikut bereaksi. Coba klik fotoku juga!</p>
+        </div>
+
+        <div class="photo-wrap" id="photoWrap">
+          <div class="ring"></div>
+          <div class="photo">
+            <span class="initials">Luna</span>
+            <img src="foto.jpg" alt="Foto Eugenia" onerror="this.remove()">
+          </div>
+          <span class="orb o1">HTML</span>
+          <span class="orb o2">CSS</span>
+          <span class="orb o3">JS</span>
+          <span class="orb o4">UI/UX</span>
+        </div>
+      </div>
+      <a class="scroll-down" href="#about" aria-label="Scroll ke bawah">↓</a>
+    </section>
+
+    <section id="about" class="wrap">
+      <h2>Tentang saya</h2>
+      <div class="about-grid">
+        <p>Saya Eugenia V.Luna Prima Wanguwesio, mahasiswa S1 Teknik Informatika di Institut Teknologi PLN, Jakarta. Saya terbiasa mengoordinasikan proyek, bekerja dalam tim, dan cepat belajar hal baru. Di kampus saya aktif di UKM Paduan Suara dan kepanitiaan, di luar itu saya suka mendesain UI dan membangun website responsif.</p>
+        <div class="stats">
+          <div><b data-count="4">0</b><span>proyek unggulan</span></div>
+          <div><b data-count="2">0</b><span>live site di GitHub Pages</span></div>
+          <div><b data-count="2028">0</b><span>target lulus</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="wrap">
+      <h2>Skills & tools</h2>
+      <div class="tabs" id="skillTabs"></div>
+      <div class="chips" id="skillList"></div>
+      <p class="learning">Lagi belajar: <b>React</b>, <b>Back-end & Database</b>, <b>C# with .NET</b></p>
+    </section>
+
+    <section id="projects" class="wrap">
+      <h2>Proyek</h2>
+      <div class="grid" id="projectGrid"></div>
+    </section>
+
+    <section id="experience" class="wrap">
+      <h2>Pengalaman & sertifikasi</h2>
+      <ol class="timeline" id="timeline"></ol>
+      <h3>Pelatihan & sertifikasi</h3>
+      <ul class="certs" id="certs"></ul>
+    </section>
+
+    <section id="contact" class="wrap">
+      <h2>Yuk, bikin sesuatu bareng</h2>
+      <div class="contact">
+        <div>
+          <p>Terbuka untuk magang, proyek tim, dan kolaborasi. Cengkareng, Jakarta Barat.</p>
+          <p><a href="mailto:eugeniawanguwsio68@gmail.com">eugeniawanguwsio68@gmail.com</a></p>
+          <p><a href="https://github.com/lunah97" target="_blank" rel="noopener">github.com/lunah97</a></p>
+        </div>
+        <form id="form">
+          <label>Nama <input name="name" required></label>
+          <label>Pesan <textarea name="msg" rows="4" required></textarea></label>
+          <button class="btn primary" type="submit">Kirim lewat email</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Eugenia V. Luna Prima Wanguwesio</footer>
+
+  <dialog id="modal">
+    <button class="icon-btn close" id="closeModal" aria-label="Tutup">✕</button>
+    <div id="modalBody"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
